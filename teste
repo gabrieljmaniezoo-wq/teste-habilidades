@@ -1,0 +1,21 @@
+./src/app/page.tsx (348:25)
+
+Ecmascript file had an error
+  346 | type Step = 'landing' | 'test' | 'payment' | 'success'
+  347 |
+> 348 | export default function Home() {
+      |                         ^^^^
+  349 |   const [currentStep, setCurrentStep] = useState<Step>('landing')
+  350 |   const [currentQuestion, setCurrentQuestion] = useState(0)
+  351 |   const [answers, setAnswers] = useState<Record<number, string>>({})
+
+the name `Home` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
